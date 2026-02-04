@@ -1,0 +1,22 @@
+# Requirements para Sistema de Reservas de Canchas Deportivas
+# Aplicación de Escritorio con Tkinter + Integración Mercado Pago
+
+# Mercado Pago SDK (para pagos online)
+mercadopago==2.2.1
+
+# Utilidades HTTP
+requests==2.31.0
+
+# Gráficos (opcional, para reportes visuales)
+matplotlib>=3.5.0
+
+# UI Moderna y efectos visuales
+customtkinter==5.2.2
+Pillow>=10.0.0
+ttkbootstrap==1.10.1
+
+# Códigos QR
+qrcode[pil]==7.4.2
+
+# Base de datos SQLite (incluido en Python estándar)
+# tkinter (incluido en Python estándar)
